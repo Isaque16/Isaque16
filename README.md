@@ -1,4 +1,4 @@
-<img src="https://media.licdn.com/dms/image/v2/D4D16AQG2EOAkJSDm8w/profile-displaybackgroundimage-shrink_350_1400/B4DZZ0MuYXGgAY-/0/1745706215444?e=1782345600&v=beta&t=FwdD_mMCftZ4B6uWCYXw9UhJtuxmIb8GuV3YQZXIwUo" />
+<img src="https://media.licdn.com/dms/image/v2/D4D16AQG2EOAkJSDm8w/profile-displaybackgroundimage-shrink_350_1400/B4DZZ0MuYXGgAY-/0/1745706215444?e=1797465600&v=beta&t=zN8R8jEJrq7MfpRsVy9z9TB6bX1zM84CYQI7HFiPSaI" />
 
 <main align="center">
   <div>
